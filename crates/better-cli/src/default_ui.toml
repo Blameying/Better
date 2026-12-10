@@ -1,0 +1,372 @@
+# Declarative UI Specification for Better CLI
+# Copy to ~/.better/ui.toml (or run `better ui init`) and edit freely without recompiling.
+#
+# Style syntax:
+#   - Named theme tokens defined under [theme], or inline specs such as:
+#     "cyan bold", "#ff8a2a bold", "gray dim", "red underline"
+# Template syntax:
+#   - "{var}"                    substitute event variable
+#   - "{@sprite}"                render declarative half-block TrueColor sprite from [sprites.<name>]
+#   - "{?var}...{/var}"          render block only when `var` is non-empty
+#   - "[style]...[/]"            inline styled span using theme tokens or style expressions
+#   - "\{", "\[", "\\"           escaped literal characters
+
+[options]
+color = true
+show_reasoning = true
+# Thinking display mode: "collapsed" (1-line summary, expandable via Ctrl+O / /thinking show),
+# "expanded" (stream full thinking inline), or "hidden".
+reasoning_display = "collapsed"
+# Tool call display mode: "collapsed" (1-line summary, expandable via Ctrl+O / /tools show),
+# "expanded" (full command & output preview), or "hidden".
+tool_display = "collapsed"
+# Render assistant Markdown (headings, bold/italic, inline code, fenced code blocks, lists, quotes, tables).
+render_markdown = true
+# Syntect theme for fenced code blocks (e.g. "base16-ocean.dark", "base16-eighties.dark", "base16-mocha.dark", "Solarized (dark)").
+code_theme = "base16-ocean.dark"
+show_bash_command = true
+tool_output_preview_lines = 12
+rule_char = "─"
+banner_gap = 3
+completion_max_items = 6
+completion_col_width = 18
+
+[theme]
+accent = "#ff8a2a bold"
+brand = "#00d7af bold"
+snake = "#00b494"
+snake_eye = "#ff8a2a bold"
+rule = "#2a7b88"
+muted = "#9aa6b8"
+subtle = "#d4dce8"
+ok = "green"
+warn = "yellow"
+err = "red bold"
+tool = "#4ea1ff bold"
+cmd = "#c5d1de"
+reasoning = "#c4a7e7"
+assistant = "default"
+prompt_glyph = "#2ea8ff bold"
+user_prefix = "#2ea8ff bold"
+status_left = "white"
+status_mode = "#ff6b35 bold"
+status_right = "#b4c0cf"
+menu_selected = "#2ea8ff bold"
+menu_cmd = "white bold"
+menu_desc = "#b0bccb"
+menu_desc_selected = "white"
+md_h1 = "#00d7af bold"
+md_h2 = "#5cc8ff bold"
+md_h3 = "#f5c75b bold"
+md_bold = "white bold"
+md_italic = "#d4dce8 italic"
+md_inline_code = "#7dd3fc bg:#1b2633"
+md_code_fence = "#4c6375"
+md_quote = "#a9b7c8 italic"
+md_bullet = "#2ea8ff bold"
+md_link = "#4ea1ff underline"
+md_table_border = "#4c6375"
+
+# Startup logo (half-block 24-bit TrueColor Azure-Gold Dragon Ouroboros), paired side-by-side with `banner_info`.
+[elements.banner_icon]
+enabled = true
+template = "{@ouroboros}"
+
+[sprites.ouroboros]
+rows = [
+  "....G.....HH.....G.....",
+  "....fddGV.SS.VGddf.....",
+  "....bccb.UUUU.bccb.....",
+  ".....bcb.zyyz.bcb......",
+  "....xlbfnvYYvnfblx.....",
+  "...ICvYGYiAAiYGYvCI....",
+  "G...ryKEEJOOJEEKyr...G.",
+  "D..UQpUUUQrrQUUUpQU..D.",
+  ".Y.UjsLLsYGGYsLLsjU.Y..",
+  "..YYDjagttrrttppoDYY...",
+  "....ACCCFKKKKFmYGQQl...",
+  "..vMBqhhFFJJFFkGYDQzd..",
+  "..Muh...LJYYJL.zokSSz..",
+  ".CBh....TYGGYT...frSOA.",
+  ".Pm......wDDw.....fQUt.",
+  "yPe...............fpUzd",
+  "AAe................iUQ.",
+  "yAf................dVVy",
+  "Aye................dVVp",
+  "CCe................iVVd",
+  "yPe................gVLk",
+  "kRn...............dsWL.",
+  ".OAe..............iVWz.",
+  ".ARke............bsWs..",
+  "..OSkf..........djWWlk.",
+  "..kOSic........bjVWz...",
+  "....OUzidddddbgwWNj....",
+  ".....zUULsoosNVWNik....",
+  ".....kiOLVVVWNot.......",
+  ".........dit..d........",
+]
+
+[sprites.ouroboros.palette]
+"." = "transparent"
+"E" = "#facc15"
+"F" = "#fffbeb"
+"K" = "#05141a"
+"G" = "#fff5c8"
+"Y" = "#f5c75b"
+"D" = "#b87d1d"
+"H" = "#4ade80"
+"J" = "#0f8b7d"
+"T" = "#08444d"
+"a" = "#b38223"
+"b" = "#d5a33d"
+"c" = "#f2c04d"
+"d" = "#d4af57"
+"e" = "#f9d87f"
+"f" = "#e9ca72"
+"g" = "#9d8a3e"
+"h" = "#fcecab"
+"i" = "#b2a350"
+"j" = "#847a37"
+"k" = "#b8b065"
+"l" = "#989f48"
+"m" = "#c4d68e"
+"n" = "#b7ce82"
+"o" = "#6a7c47"
+"p" = "#7e9a55"
+"q" = "#c7e9af"
+"r" = "#84a478"
+"s" = "#56754b"
+"t" = "#65865f"
+"u" = "#afe2a6"
+"v" = "#81c678"
+"w" = "#425d42"
+"x" = "#53a656"
+"y" = "#6aae72"
+"z" = "#528c62"
+"A" = "#56a875"
+"B" = "#74d49b"
+"C" = "#4fc487"
+"I" = "#27b775"
+"L" = "#3a765b"
+"M" = "#3bce92"
+"N" = "#2e5f4f"
+"O" = "#399a7b"
+"P" = "#2cb491"
+"Q" = "#298a73"
+"R" = "#18a690"
+"S" = "#11917e"
+"U" = "#097972"
+"V" = "#116866"
+"W" = "#0e5456"
+
+[elements.banner_info]
+enabled = true
+template = """[brand]Better[/] [muted]v{version}[/]
+[subtle]{model}[/] [muted]· {provider}[/]
+[muted]{cwd_short}{?resumed} · resumed{/resumed}[/]"""
+
+[elements.composer_rule]
+enabled = true
+style = "rule"
+template = "{rule}"
+
+[elements.prompt]
+enabled = true
+template = "[prompt_glyph]❯[/] "
+
+[elements.status_left]
+enabled = true
+template = "[status_left]? for shortcuts[/]{?hint}  [muted]{hint}[/]{/hint}"
+
+[elements.status_right]
+enabled = true
+template = "[status_mode]{mode}[/] [status_right]· {model}{?ctx_short} · {ctx_short}{/ctx_short}{?cost_usd} · ${cost_usd}{/cost_usd}[/]"
+
+[elements.completion_item_selected]
+enabled = true
+template = "[menu_selected]❯ {cmd_padded}[/]  [menu_desc_selected]{desc}[/]"
+
+[elements.completion_item]
+enabled = true
+template = "  [menu_cmd]{cmd_padded}[/]  [menu_desc]{desc}[/]"
+
+[elements.completion_more]
+enabled = true
+template = "  [muted]{hint}[/]"
+
+[elements.provider_header]
+enabled = true
+template = "  [brand]{title}[/]{?subtitle}\n  [muted]{subtitle}[/]{/subtitle}"
+
+[elements.provider_item_selected]
+enabled = true
+template = "[menu_selected]❯ {label_padded}[/]  [menu_desc_selected]{meta_padded}[/]  {badge}"
+
+[elements.provider_item]
+enabled = true
+template = "  [menu_cmd]{label_padded}[/]  [menu_desc]{meta_padded}[/]  {badge}"
+
+[elements.model_item_selected]
+enabled = true
+template = "[menu_selected]❯ {id_padded}[/]  [menu_desc_selected]{meta}[/]"
+
+[elements.model_item]
+enabled = true
+template = "  [menu_cmd]{id_padded}[/]  [menu_desc]{meta}[/]"
+
+[elements.provider_badge_ok]
+enabled = true
+template = "[ok]● configured[/]"
+
+[elements.provider_badge_unset]
+enabled = true
+template = "[muted]○ not set[/]"
+
+[elements.provider_badge_custom]
+enabled = true
+template = "[accent]◇ custom[/]"
+
+[elements.provider_footer]
+enabled = true
+template = "[muted]{left}[/]"
+
+[elements.user_message]
+enabled = true
+template = "\n[user_prefix]❯[/] {text}\n"
+
+[elements.reasoning_prefix]
+enabled = true
+template = "[reasoning]▾ Thinking[/]\n"
+
+[elements.reasoning_delta]
+enabled = true
+style = "reasoning"
+template = "{delta}"
+
+[elements.reasoning_streaming]
+enabled = true
+template = "[reasoning]▸ Thinking…[/] [muted]({elapsed_s}s · {chars} chars)[/]"
+
+[elements.reasoning_collapsed]
+enabled = true
+template = "[reasoning]▸ Thought for {elapsed_s}s[/] [muted]({chars} chars · Ctrl+O or /thinking show to expand)[/]\n"
+
+[elements.reasoning_expanded_block]
+enabled = true
+template = "[reasoning]▾ Thinking ({elapsed_s}s · {chars} chars)[/]\n[reasoning]{content}[/]\n"
+
+[elements.assistant_prefix]
+enabled = true
+template = "\n"
+
+[elements.assistant_delta]
+enabled = true
+style = "assistant"
+template = "{delta}"
+
+[elements.tool_start]
+enabled = true
+template = "\n[tool]▾ {tool}[/]{?description} {description}{/description}{?timeout_s} [muted](timeout {timeout_s}s)[/]{/timeout_s}\n"
+
+[elements.tool_running]
+enabled = true
+template = "[tool]▸ {tool}[/]{?label} [subtle]{label}[/]{/label} [muted]…[/]"
+
+[elements.tool_collapsed_ok]
+enabled = true
+template = "[tool]▸ {tool}[/]{?label} [subtle]{label}[/]{/label} [ok]✓[/] [muted]({duration_s}s · {lines} lines · Ctrl+O or /tools show)[/]\n"
+
+[elements.tool_collapsed_err]
+enabled = true
+template = "[tool]▸ {tool}[/]{?label} [subtle]{label}[/]{/label} [err]✖ exit={exit_code}[/]{?killed} [warn]TIMEOUT[/]{/killed} [muted]({duration_s}s · {lines} lines · Ctrl+O or /tools show)[/]\n"
+
+[elements.tool_command]
+enabled = true
+template = "  [cmd]$ {command}[/]\n"
+
+[elements.tool_end]
+enabled = true
+template = "  [ok]✓[/] [muted]exit={exit_code} ({duration_s}s, {total_chars} chars)[/]{?killed} [warn]TIMEOUT[/]{/killed}\n"
+
+[elements.tool_output_line]
+enabled = true
+template = "  [muted]│[/] {line}\n"
+
+[elements.tool_output_omitted]
+enabled = true
+template = "  [muted]… ({omitted_lines} more lines; full log: {full_output_path})[/]\n"
+
+[elements.transcript_edited]
+enabled = true
+template = "[accent]✎ context edited[/] [muted]({when}: {items_before} → {items_after} items{?tokens_after_est}, ~{tokens_after_est} tokens{/tokens_after_est})[/]\n"
+
+[elements.transcript_reverted]
+enabled = true
+template = "[warn]↺ transcript edit rejected by API; restored last accepted state[/] [muted]({reason})[/]\n"
+
+[elements.model_switched]
+enabled = true
+template = "[accent]⇄ switched model[/] [muted]{from_model} ({from_provider}) → {to_model} ({to_provider})[/]\n"
+
+[elements.retry]
+enabled = true
+template = "[warn]↻ retry {attempt}{?max_retries}/{max_retries}{/max_retries} in {wait_s}s[/] [muted]({reason})[/]\n"
+
+[elements.compaction_start]
+enabled = true
+template = "[accent]⟐ compacting context[/] [muted]({tokens_before} tokens, {reason})[/]\n"
+
+[elements.compaction_done]
+enabled = true
+template = "[ok]⟐ compacted[/] [muted]({old_items} → {new_items} items, ~{estimated_tokens_after} tokens)[/]\n"
+
+[elements.compaction_failed]
+enabled = true
+template = "[warn]⟐ compaction skipped[/] [muted]({error})[/]\n"
+
+# Compact per-turn inline meter (disabled by default since the bottom status bar shows live usage).
+[elements.meter]
+enabled = false
+template = "[muted]turn {turn} · ctx {last_context_tokens}{?context_window}/{context_window}{/context_window} · in {total_input_tokens}{?cache_pct} ({cache_pct}% cached){/cache_pct} · out {total_output_tokens}{?cost_usd} · ${cost_usd}{/cost_usd} · {elapsed_s}s[/]\n"
+
+# Detailed usage output for the explicit `/status` command.
+[elements.status_detail]
+enabled = true
+template = "[brand]Status[/] [subtle]turn {turn} · {model} ({provider}) · ctx {last_context_tokens}{?context_window}/{context_window}{/context_window} · in {total_input_tokens}{?cache_pct} ({cache_pct}% cached){/cache_pct} · out {total_output_tokens}{?cost_usd} · ${cost_usd}{/cost_usd} · {elapsed_s}s[/]\n"
+
+[elements.notice]
+enabled = true
+template = "[warn][{level}][/] {message}\n"
+
+[elements.turn_error]
+enabled = true
+template = "[err]✖ {status}:[/] {summary}\n"
+
+[elements.system_info]
+enabled = true
+template = "[subtle]{message}[/]\n"
+
+[elements.system_error]
+enabled = true
+template = "[err]{message}[/]\n"
+
+[elements.interrupt_hint]
+enabled = true
+template = "[muted]^C (press Ctrl-D or /exit to quit)[/]\n"
+
+[elements.help]
+enabled = true
+template = """[brand]Shortcuts & Commands[/]
+  [accent]Enter[/]                        Submit message
+  [accent]Alt+Enter / Ctrl+J[/]           Insert newline
+  [accent]↑ / ↓[/]                        Navigate input history
+  [accent]Tab[/]                          Complete slash command
+  [accent]Ctrl+O[/]                       Expand last turn's collapsed thinking & tools
+  [accent]Ctrl+T[/]                       Toggle thinking collapsed / expanded
+  [accent]Ctrl+E[/]                       Toggle tool calls collapsed / expanded
+  [accent]Ctrl+C[/]                       Cancel running turn / clear input
+  [accent]Ctrl+D[/]                       Exit session
+
+{commands}
+  [accent]!<command>[/]                   Run a local shell command and share output
+"""

@@ -1,0 +1,31 @@
+[package]
+name = "better-session"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Session persistence, auth store, project trust, git per-turn snapshots, CLI MCP client, and export."
+
+[lints]
+workspace = true
+
+[dependencies]
+anyhow = { workspace = true }
+async-trait = { workspace = true }
+better-core = { workspace = true }
+better-harness = { workspace = true }
+better-protocol = { workspace = true }
+better-providers = { workspace = true }
+chrono = { workspace = true }
+dirs = { workspace = true }
+regex = { workspace = true }
+reqwest = { workspace = true }
+secrecy = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+sha2 = { workspace = true }
+tempfile = { workspace = true }
+tokio = { workspace = true }
+tokio-util = { workspace = true }
+unicode-width = { workspace = true }
+uuid = { workspace = true }

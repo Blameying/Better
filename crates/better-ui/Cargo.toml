@@ -1,0 +1,15 @@
+[package]
+name = "better-ui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Shared frontend foundation for Better (renderer-agnostic Markdown IR, syntect highlighting, and unified Slash command registry)."
+
+[lints]
+workspace = true
+
+[dependencies]
+better-session = { workspace = true }
+pulldown-cmark = { workspace = true }
+syntect = { workspace = true }

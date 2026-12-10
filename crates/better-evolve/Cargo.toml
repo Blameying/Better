@@ -1,0 +1,33 @@
+[package]
+name = "better-evolve"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Outer self-iteration orchestrator, blind selector, causal attribution, and read-only domain experience library for Better."
+
+[lints]
+workspace = true
+
+[dependencies]
+anyhow = { workspace = true }
+async-trait = { workspace = true }
+better-core = { workspace = true }
+better-harness = { workspace = true }
+better-protocol = { workspace = true }
+better-providers = { workspace = true }
+better-session = { workspace = true }
+chrono = { workspace = true }
+futures = { workspace = true }
+regex = { workspace = true }
+secrecy = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+sha2 = { workspace = true }
+tempfile = { workspace = true }
+tokio = { workspace = true }
+tokio-util = { workspace = true }
+uuid = { workspace = true }
+
+[dev-dependencies]
+wiremock = { workspace = true }

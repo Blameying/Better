@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="hero-en-title hero-en-desc">
+  <title id="hero-en-title">Better — Terminal-Native Multi-Agent Coding Workbench</title>
+  <desc id="hero-en-desc">Hero banner for Better, a Rust multi-agent coding workbench and declarative harness featuring split-pane Lunar Surface TUI, Inline REPL, Headless JSONL mode, and append-only trajectory forking.</desc>
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#13161f"/>
+      <stop offset="55%" stop-color="#1a1b26"/>
+      <stop offset="100%" stop-color="#151927"/>
+    </linearGradient>
+    <radialGradient id="teal-glow" cx="78%" cy="35%" r="48%">
+      <stop offset="0%" stop-color="#00d7af" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#7aa2f7" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#1a1b26" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d7af"/>
+      <stop offset="55%" stop-color="#7aa2f7"/>
+      <stop offset="100%" stop-color="#bb9af7"/>
+    </linearGradient>
+    <pattern id="dot-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#3e4b6b" opacity="0.38"/>
+    </pattern>
+  </defs>
+
+  <!-- Opaque Rounded Canvas (GitHub Light & Dark Safe) -->
+  <rect x="0" y="0" width="1200" height="360" rx="20" fill="url(#bg-grad)"/>
+  <rect x="0" y="0" width="1200" height="360" rx="20" fill="url(#dot-grid)"/>
+  <rect x="0" y="0" width="1200" height="360" rx="20" fill="url(#teal-glow)"/>
+  <rect x="1" y="1" width="1198" height="358" rx="19" fill="none" stroke="#2d3650" stroke-width="2"/>
+  <rect x="56" y="0" width="280" height="4" rx="2" fill="url(#accent-line)"/>
+
+  <!-- Left Content Zone -->
+  <rect x="56" y="48" width="310" height="36" rx="18" fill="#1e2436" stroke="#34405e" stroke-width="1.5"/>
+  <circle cx="78" cy="66" r="5" fill="#00d7af"/>
+  <text x="94" y="72" fill="#c0caf5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="16" font-weight="600" letter-spacing="0.8">RUST · 10 CRATES · MIT</text>
+
+  <!-- Brand Wordmark + Geometric Cursor Glyph -->
+  <text x="56" y="166" fill="#e6edff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="74" font-weight="800" letter-spacing="-1.5">Better</text>
+  <rect x="284" y="114" width="14" height="54" rx="3" fill="#00d7af"/>
+
+  <!-- Value Proposition -->
+  <text x="56" y="216" fill="#c0caf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="600">Terminal-Native Multi-Agent Coding Workbench</text>
+  <text x="56" y="248" fill="#8b95ba" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19" font-weight="400">One Rust binary for split-pane TUI, Inline REPL &amp; Headless JSONL</text>
+
+  <!-- Feature Pills -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600">
+    <rect x="56" y="278" width="174" height="40" rx="10" fill="#162a2a" stroke="#00d7af" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="143" y="304" text-anchor="middle" fill="#00d7af">Split-Pane TUI</text>
+
+    <rect x="244" y="278" width="212" height="40" rx="10" fill="#1d243b" stroke="#7aa2f7" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="350" y="304" text-anchor="middle" fill="#7aa2f7">Trajectory &amp; /fork</text>
+
+    <rect x="470" y="278" width="204" height="40" rx="10" fill="#261f38" stroke="#bb9af7" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="572" y="304" text-anchor="middle" fill="#bb9af7">Declarative Harness</text>
+  </g>
+
+  <!-- Right Schematic Panel: Project-Native Lunar Surface Workspace Wireframe -->
+  <g transform="translate(720, 44)">
+    <rect x="0" y="0" width="432" height="272" rx="14" fill="#13161f" stroke="#364262" stroke-width="1.8"/>
+    <rect x="0" y="0" width="432" height="32" rx="14" fill="#181c29"/>
+    <rect x="0" y="18" width="432" height="14" fill="#181c29"/>
+    <line x1="0" y1="32" x2="432" y2="32" stroke="#283149" stroke-width="1.2"/>
+    <circle cx="18" cy="16" r="5" fill="#f7768e"/>
+    <circle cx="34" cy="16" r="5" fill="#e0af68"/>
+    <circle cx="50" cy="16" r="5" fill="#9ece6a"/>
+    <text x="216" y="21" text-anchor="middle" fill="#8b95ba" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="16">better tui · Lunar Surface</text>
+
+    <!-- Left Sidebar Rail -->
+    <rect x="10" y="42" width="110" height="190" rx="8" fill="#171b27" stroke="#283149" stroke-width="1"/>
+    <text x="20" y="62" fill="#7882a8" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="16" font-weight="700">SESSIONS</text>
+    <rect x="16" y="72" width="98" height="26" rx="5" fill="#262e45"/>
+    <rect x="16" y="72" width="3" height="26" rx="1.5" fill="#00d7af"/>
+    <text x="26" y="90" fill="#e6edff" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="16" font-weight="600">lead</text>
+    <text x="26" y="116" fill="#7dcfff" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="16">└ review</text>
+    <text x="24" y="146" fill="#e0af68" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="16" font-weight="700">! pay-svc</text>
+    <line x1="18" y1="164" x2="112" y2="164" stroke="#283149" stroke-width="1"/>
+    <text x="22" y="186" fill="#7882a8" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="16">Tasks</text>
+    <text x="22" y="210" fill="#7882a8" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="16">Inbox</text>
+
+    <!-- Center Lead Pane -->
+    <rect x="128" y="42" width="146" height="190" rx="8" fill="#1a1b26" stroke="#00d7af" stroke-opacity="0.5" stroke-width="1.2"/>
+    <rect x="128" y="42" width="146" height="26" rx="8" fill="#21273b"/>
+    <rect x="128" y="56" width="146" height="12" fill="#21273b"/>
+    <text x="140" y="60" fill="#00d7af" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="16" font-weight="700">Lead</text>
+    <rect x="140" y="80" width="110" height="10" rx="4" fill="#3a4566"/>
+    <rect x="140" y="98" width="84" height="10" rx="4" fill="#9ece6a" opacity="0.65"/>
+    <rect x="140" y="118" width="122" height="54" rx="6" fill="#141620" stroke="#2d3650" stroke-width="1"/>
+    <rect x="150" y="130" width="76" height="8" rx="3" fill="#bb9af7" opacity="0.75"/>
+    <rect x="150" y="144" width="96" height="8" rx="3" fill="#7aa2f7" opacity="0.7"/>
+    <rect x="150" y="158" width="60" height="8" rx="3" fill="#7dcfff" opacity="0.7"/>
+    <rect x="140" y="184" width="118" height="10" rx="4" fill="#3a4566"/>
+    <rect x="140" y="202" width="90" height="10" rx="4" fill="#2f3852"/>
+
+    <!-- Right Subagent Split Pane -->
+    <rect x="282" y="42" width="140" height="190" rx="8" fill="#1a1b26" stroke="#364262" stroke-width="1"/>
+    <rect x="282" y="42" width="140" height="26" rx="8" fill="#1d2233"/>
+    <rect x="282" y="56" width="140" height="12" fill="#1d2233"/>
+    <text x="294" y="60" fill="#bb9af7" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="16" font-weight="700">Subagent</text>
+    <rect x="292" y="78" width="120" height="44" rx="6" fill="#21273b" stroke="#e0af68" stroke-width="1.3"/>
+    <text x="302" y="98" fill="#e0af68" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="16" font-weight="700">! ready</text>
+    <text x="302" y="115" fill="#7dcfff" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="16">[N] view</text>
+    <rect x="294" y="136" width="112" height="10" rx="4" fill="#7aa2f7" opacity="0.65"/>
+    <rect x="294" y="154" width="96" height="10" rx="4" fill="#3a4566"/>
+    <rect x="294" y="172" width="108" height="10" rx="4" fill="#3a4566"/>
+    <rect x="294" y="190" width="82" height="10" rx="4" fill="#9ece6a" opacity="0.65"/>
+
+    <!-- Bottom Lualine Statusbar -->
+    <rect x="10" y="240" width="412" height="24" rx="6" fill="#181c29"/>
+    <rect x="10" y="240" width="84" height="24" rx="6" fill="#00d7af"/>
+    <text x="52" y="257" text-anchor="middle" fill="#0b1416" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="16" font-weight="800">NORMAL</text>
+    <text x="108" y="257" fill="#c0caf5" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="16">&lt;leader&gt; · /fork</text>
+    <rect x="330" y="240" width="92" height="24" rx="6" fill="#9ece6a"/>
+    <text x="376" y="257" text-anchor="middle" fill="#0b1416" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="16" font-weight="800">Ctrl+\</text>
+  </g>
+</svg>

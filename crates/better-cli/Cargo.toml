@@ -1,0 +1,40 @@
+[package]
+name = "better-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Inline CLI/REPL frontend driven by better-protocol and a declarative UI spec parser."
+
+[[bin]]
+name = "better"
+path = "src/main.rs"
+
+[lints]
+workspace = true
+
+[dependencies]
+anyhow = { workspace = true }
+better-core = { workspace = true }
+better-evolve = { workspace = true }
+better-harness = { workspace = true }
+better-protocol = { workspace = true }
+better-providers = { workspace = true }
+better-session = { workspace = true }
+better-team = { workspace = true }
+better-tui = { workspace = true }
+better-ui = { workspace = true }
+clap = { workspace = true }
+crossterm = { workspace = true }
+secrecy = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+tokio-util = { workspace = true }
+toml = { workspace = true }
+unicode-width = { workspace = true }
+url = { workspace = true }
+
+[dev-dependencies]
+async-trait = { workspace = true }
+tempfile = { workspace = true }

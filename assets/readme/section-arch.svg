@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 116" width="1200" height="116" role="img" aria-labelledby="s2-title s2-desc">
+  <title id="s2-title">02 架构设计 — 十 Crate 分层与只追加轨迹</title>
+  <desc id="s2-desc">Section header for Better's 10-crate layered architecture, frontend-runtime decoupling, and append-only trajectory forking.</desc>
+  <rect x="0" y="0" width="1200" height="116" rx="14" fill="#151926"/>
+  <rect x="1" y="1" width="1198" height="114" rx="13" fill="none" stroke="#2b3450" stroke-width="2"/>
+  <rect x="0" y="18" width="6" height="80" rx="3" fill="#7aa2f7"/>
+  <rect x="34" y="32" width="64" height="52" rx="10" fill="#1c243d" stroke="#7aa2f7" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="66" y="67" text-anchor="middle" fill="#7aa2f7" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="26" font-weight="800">02</text>
+  <text x="120" y="58" fill="#e6edff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="38" font-weight="800">架构设计</text>
+  <text x="120" y="92" fill="#8b95ba" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="20">十个独立 Crate 分层解耦 · 只追加事件轨迹 · 会话状态与工作区文件隔离</text>
+</svg>

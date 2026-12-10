@@ -1,0 +1,32 @@
+[package]
+name = "better-team"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "In-process parallel subagents, shared mailbox, shared DAG task board, and local cross-session IPC for Better."
+
+[lints]
+workspace = true
+
+[dependencies]
+anyhow = { workspace = true }
+async-trait = { workspace = true }
+better-core = { workspace = true }
+better-harness = { workspace = true }
+better-protocol = { workspace = true }
+better-providers = { workspace = true }
+better-session = { workspace = true }
+chrono = { workspace = true }
+getrandom = { workspace = true }
+secrecy = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+sha2 = { workspace = true }
+subtle = { workspace = true }
+tokio = { workspace = true }
+tokio-util = { workspace = true }
+uuid = { workspace = true }
+
+[dev-dependencies]
+tempfile = { workspace = true }

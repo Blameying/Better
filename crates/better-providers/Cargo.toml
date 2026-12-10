@@ -1,0 +1,28 @@
+[package]
+name = "better-providers"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Multi-provider LLM API adapters (OpenAI Chat, OpenAI Responses, Anthropic Messages) with lossless transcript handling."
+
+[lints]
+workspace = true
+
+[dependencies]
+async-trait = { workspace = true }
+base64 = { workspace = true }
+better-protocol = { workspace = true }
+bytes = { workspace = true }
+futures = { workspace = true }
+regex = { workspace = true }
+reqwest = { workspace = true }
+secrecy = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+tokio-util = { workspace = true }
+url = { workspace = true }
+
+[dev-dependencies]
+wiremock = { workspace = true }

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 116" width="1200" height="116" role="img" aria-labelledby="s1-en-title s1-en-desc">
+  <title id="s1-en-title">01 TUI Showcase — Lunar Surface Workbench</title>
+  <desc id="s1-en-desc">Section header for Better TUI real screenshots showing multi-session split panes, which-key overlay, and floating interactive PTY.</desc>
+  <rect x="0" y="0" width="1200" height="116" rx="14" fill="#151926"/>
+  <rect x="1" y="1" width="1198" height="114" rx="13" fill="none" stroke="#2b3450" stroke-width="2"/>
+  <rect x="0" y="18" width="6" height="80" rx="3" fill="#00d7af"/>
+  <rect x="34" y="32" width="64" height="52" rx="10" fill="#162a2a" stroke="#00d7af" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="66" y="67" text-anchor="middle" fill="#00d7af" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="26" font-weight="800">01</text>
+  <text x="120" y="58" fill="#e6edff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="38" font-weight="800">TUI Showcase</text>
+  <text x="120" y="92" fill="#8b95ba" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20">Lunar Surface workbench: multi-session split panes, &lt;leader&gt; which-key &amp; floating PTY</text>
+</svg>

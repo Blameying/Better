@@ -1,0 +1,8 @@
+/target
+/research
+Cargo.lock
+.env
+.env.*
+*.log
+.DS_Store
+.better-test-*

@@ -1,0 +1,73 @@
+# Better — Workspace Configuration
+[workspace]
+resolver = "3"
+members = [
+    "crates/better-protocol",
+    "crates/better-providers",
+    "crates/better-harness",
+    "crates/better-core",
+    "crates/better-session",
+    "crates/better-team",
+    "crates/better-evolve",
+    "crates/better-ui",
+    "crates/better-tui",
+    "crates/better-cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+rust-version = "1.89"
+
+[workspace.lints.rust]
+unsafe_code = "deny"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+
+[workspace.dependencies]
+anyhow = "1.0"
+arboard = { version = "3.6", default-features = false, features = ["image-data"] }
+async-trait = "0.1"
+base64 = "0.22"
+bytes = "1.10"
+chrono = { version = "0.4", features = ["serde"] }
+clap = { version = "4.5", features = ["derive", "env"] }
+crossterm = "0.28"
+dirs = "6.0"
+futures = "0.3"
+getrandom = "0.2"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "gif", "webp"] }
+portable-pty = "0.8"
+pulldown-cmark = { version = "0.13", default-features = false }
+ratatui = "0.29"
+ratatui-image = { version = "4.2", default-features = false, features = ["crossterm"] }
+regex = "1.11"
+reqwest = { version = "0.12", default-features = false, features = ["json", "stream", "rustls-tls"] }
+secrecy = { version = "0.10", features = ["serde"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+subtle = "2.6"
+syntect = { version = "5", default-features = false, features = ["default-fancy"] }
+tempfile = "3.17"
+thiserror = "2.0"
+tokio = { version = "1.44", features = ["full"] }
+tokio-util = { version = "0.7", features = ["rt"] }
+toml = "0.8"
+unicode-width = "0.2"
+url = "2.5"
+uuid = { version = "1.15", features = ["v4", "serde"] }
+vt100 = "0.15"
+wiremock = "0.6"
+
+better-protocol = { path = "crates/better-protocol" }
+better-providers = { path = "crates/better-providers" }
+better-harness = { path = "crates/better-harness" }
+better-core = { path = "crates/better-core" }
+better-session = { path = "crates/better-session" }
+better-team = { path = "crates/better-team" }
+better-evolve = { path = "crates/better-evolve" }
+better-ui = { path = "crates/better-ui" }
+better-tui = { path = "crates/better-tui" }
